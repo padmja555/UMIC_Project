@@ -1,0 +1,9 @@
+
+1.open chrome browser, click on the three dots, 
+select setting, click on About Chrome
+2.get the chrome version.
+3.go to site  and chrome driver
+https://chromedriver.chromium.org/
+4.Delete all chrome driver old directory.(before copy)
+5.copy downloaded zipfile from download directory to driver location.
+6.Extract all the zipfile.
